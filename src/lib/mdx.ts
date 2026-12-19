@@ -2,66 +2,10 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 
-export interface PostFrontmatter {
-  title: string;
-  date: string;
-  description: string;
-  tags: string[];
-  draft?: boolean;
-}
-
-export interface Post {
-  slug: string;
-  frontmatter: PostFrontmatter;
-  content: string;
-}
-
 const postsDir = path.join(process.cwd(), "src/content/blog");
 const projectsDir = path.join(process.cwd(), "src/content/portfolio");
 const bootcampDir = path.join(process.cwd(), "src/content/bootcamp");
 const clubDir = path.join(process.cwd(), "src/content/club");
-
-export function getPostSlugs(): string[] {
-  if (!fs.existsSync(postsDir)) return [];
-  return fs
-    .readdirSync(postsDir)
-    .filter((f) => f.endsWith(".mdx") || f.endsWith(".md"))
-    .map((f) => f.replace(/\.(mdx|md)$/, ""));
-}
-
-export function getPostBySlug(slug: string): Post {
-  const mdxPath = path.join(postsDir, `${slug}.mdx`);
-  const mdPath = path.join(postsDir, `${slug}.md`);
-  const filePath = fs.existsSync(mdxPath) ? mdxPath : mdPath;
-
-  const raw = fs.readFileSync(filePath, "utf-8");
-  const { data, content } = matter(raw);
-
-  return {
-    slug,
-    frontmatter: {
-      title: data.title ?? slug,
-      date: data.date ?? "",
-      description: data.description ?? "",
-      tags: data.tags ?? [],
-      draft: data.draft ?? false,
-    },
-    content,
-  };
-}
-
-export function getAllPosts(): Post[] {
-  return getPostSlugs()
-    .map(getPostBySlug)
-    .filter((post) => !post.frontmatter.draft)
-    .sort(
-      (a, b) =>
-        new Date(b.frontmatter.date).getTime() -
-        new Date(a.frontmatter.date).getTime()
-    );
-}
-
-export { formatDate } from "./format";
 
 export interface BlogItem {
   title: string;
@@ -120,7 +64,7 @@ export function getAllProjects(): ProjectItem[] {
         content: content.trim() || undefined,
       };
     })
-    .sort((a: any, b: any) => a._order - b._order)
+    .sort((a, b) => a._order - b._order)
     .map(({ _order: _, ...p }) => p);
 }
 

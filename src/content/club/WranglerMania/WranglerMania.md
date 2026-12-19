@@ -5,8 +5,6 @@ id: wrangler-mania
 tags: [지프, 랭글러, 정모, 오프로드]
 color: "#fb923c"
 order: 1
-pamphletTitle: 2026 전국 정모
-pamphletUrl: /pamphlet/wrangler-2026
 ---
 
 # Wrangler Mania

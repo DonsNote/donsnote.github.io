@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef, useMemo } from "react";
 import Link from "next/link";
 import Fuse from "fuse.js";
 import { SearchItem } from "@/lib/search";
@@ -15,32 +15,27 @@ const typeColor: Record<SearchItem["type"], string> = { post: "var(--accent)", p
 
 export default function HeaderSearch({ items }: HeaderSearchProps) {
   const [query, setQuery] = useState("");
-  const [results, setResults] = useState<SearchItem[]>([]);
   const [open, setOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
-  const fuse = useRef(
-    new Fuse(items, {
-      keys: [
-        { name: "title", weight: 0.6 },
-        { name: "description", weight: 0.3 },
-        { name: "tags", weight: 0.1 },
-      ],
-      threshold: 0.4,
-    })
+  const fuse = useMemo(
+    () =>
+      new Fuse(items, {
+        keys: [
+          { name: "title", weight: 0.6 },
+          { name: "description", weight: 0.3 },
+          { name: "tags", weight: 0.1 },
+        ],
+        threshold: 0.4,
+      }),
+    [items]
   );
 
-  useEffect(() => {
-    if (!query.trim()) {
-      setResults([]);
-      setOpen(false);
-      return;
-    }
-    const res = fuse.current.search(query).map((r) => r.item);
-    setResults(res);
-    setOpen(true);
-  }, [query]);
+  const results = useMemo(
+    () => (query.trim() ? fuse.search(query).map((r) => r.item) : []),
+    [fuse, query]
+  );
 
   // 외부 클릭 시 닫기
   useEffect(() => {
@@ -84,7 +79,10 @@ export default function HeaderSearch({ items }: HeaderSearchProps) {
           ref={inputRef}
           type="text"
           value={query}
-          onChange={(e) => setQuery(e.target.value)}
+          onChange={(e) => {
+            setQuery(e.target.value);
+            setOpen(!!e.target.value.trim());
+          }}
           placeholder="검색..."
           className="w-40 focus:w-56 pl-8 pr-3 py-1.5 rounded-md text-sm outline-none transition-all duration-200"
           style={{
