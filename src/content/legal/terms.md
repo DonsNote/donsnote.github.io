@@ -35,7 +35,7 @@ These terms may be updated. The date above shows the latest version.
 
 ### 7. Contact
 
-[4x4factory1@gmail.com](mailto:4x4factory1@gmail.com)
+[neveradio@gmail.com](mailto:neveradio@gmail.com)
 
 ### 이용약관 (요약)
 

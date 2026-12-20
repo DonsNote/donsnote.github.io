@@ -41,7 +41,7 @@ The app is not directed to children and is used only by the adult channel owner.
 
 ### 7. Contact
 
-[4x4factory1@gmail.com](mailto:4x4factory1@gmail.com)
+[neveradio@gmail.com](mailto:neveradio@gmail.com)
 
 ### 개인정보처리방침 (요약)
 
