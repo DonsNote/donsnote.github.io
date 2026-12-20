@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Footer() {
   return (
     <footer
@@ -27,6 +29,11 @@ export default function Footer() {
           GitHub Pages
         </a>
         .
+      </p>
+      <p className="mt-2">
+        <Link href="/privacy" style={{ color: "var(--text-muted)" }} className="underline">
+          개인정보처리방침
+        </Link>
       </p>
     </footer>
   );
