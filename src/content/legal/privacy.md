@@ -1,58 +1,48 @@
 ---
-title: 개인정보처리방침
-description: DonsNote가 개발·배포하는 모든 앱에 적용되는 개인정보처리방침입니다.
+title: Privacy Policy
+description: "Last updated: December 17, 2026"
 date: "2026.12"
 tags: []
 ---
 
-DonsNote(이하 "개발자")는 개발자가 만들어 배포하는 모든 애플리케이션(이하 "앱")을 이용하는 사용자의 개인정보를 소중히 여기며, 「개인정보 보호법」 등 관련 법령을 준수합니다. 이 방침은 아래 "앱별 안내"에 나열된 앱을 포함해 개발자가 배포하는 모든 앱에 적용됩니다.
+This page contains the privacy policies for apps made by DonsNote.
 
-## 1. 수집하는 개인정보
+## ShortsMaker.Don
 
-개발자는 앱 이용을 위해 회원가입을 요구하지 않으며, 이름·이메일·전화번호 등 사용자를 식별할 수 있는 개인정보를 개발자의 서버로 수집하거나 저장하지 않습니다.
+This policy explains how ShortsMaker.Don ("the app") handles information. The app is a private tool made by DonsNote and used only by the 4x4factory channel owner.
 
-앱에서 사용자가 불러오거나 만든 파일, 앱 설정 등은 사용자의 기기 안에만 저장되며 개발자에게 전송되지 않습니다.
+### 1. Information we access
 
-## 2. 운영체제 및 앱 스토어가 수집하는 정보
+- **TikTok account**: when the owner signs in with TikTok, the app receives an access token and the account's basic profile (open ID, display name) through the `user.info.basic` scope, and permission to upload videos as drafts through the `video.upload` scope.
+- **YouTube account**: an access token that allows uploading videos to the owner's channel.
+- **Videos**: only videos the owner places on their own computer.
 
-앱을 내려받거나 실행할 때 Apple(App Store, macOS), Microsoft(Microsoft Store, Windows) 등 플랫폼 사업자가 다운로드 통계, 충돌 보고서 등을 수집할 수 있습니다. 이 정보는 사용자가 해당 플랫폼에서 동의한 범위 안에서 각 사업자의 개인정보처리방침에 따라 처리되며, 개발자는 플랫폼이 제공하는 익명 통계만 확인할 수 있습니다.
+The app does not access, collect or store information about any other TikTok or YouTube users, followers, comments or messages.
 
-## 3. 외부 서비스 연동
+### 2. How information is used
 
-일부 앱은 사용자가 직접 선택한 경우에 한해 외부 서비스(예: 영상 플랫폼, AI API 등)와 연동될 수 있습니다. 이때 사용자가 입력하거나 선택한 데이터는 해당 서비스로 직접 전송되며, 그 처리는 해당 서비스의 이용약관과 개인정보처리방침을 따릅니다. 연동되는 외부 서비스가 있는 앱은 아래 "앱별 안내"에 그 내용을 밝힙니다.
+Tokens are used only to upload the owner's approved clips to the owner's own accounts and to show which account is connected.
 
-## 4. 개인정보의 제3자 제공
+### 3. Storage and security
 
-개발자는 사용자의 개인정보를 수집하지 않으므로 제3자에게 제공하지 않습니다. 단, 법령에 따라 요구되는 경우는 예외로 합니다.
+Tokens are stored only on the owner's computer in files readable only by the owner. They are not sent to any server operated by the app. There is no app server, database in the cloud, analytics or advertising.
 
-## 5. 보관 및 파기
+### 4. Sharing
 
-기기에 저장된 데이터는 사용자가 직접 삭제하거나 앱을 삭제하면 함께 삭제됩니다.
+Information is not sold or shared with third parties. Videos are sent only to TikTok and YouTube, at the owner's request.
 
-## 6. 아동의 개인정보
+### 5. Retention and deletion
 
-개발자는 만 14세 미만 아동의 개인정보를 고의로 수집하지 않습니다.
+Tokens are kept until the owner signs out or deletes them. Access can be revoked at any time in TikTok (Settings and privacy > Security > Manage app permissions) or in Google account settings. Deleting the token files on the owner's computer removes all stored account information.
 
-## 7. 사용자의 권리
+### 6. Children
 
-사용자는 언제든지 기기에 저장된 앱 데이터를 삭제할 수 있습니다. 개인정보와 관련해 궁금한 점이 있으면 아래 문의처로 연락해 주세요.
+The app is not directed to children and is used only by the adult channel owner.
 
-## 8. 앱별 안내
+### 7. Contact
 
-### ShortsMaker.Don
+[4x4factory1@gmail.com](mailto:4x4factory1@gmail.com)
 
-- **플랫폼**: macOS, Windows
-- **개인정보 수집**: 없음
-- **데이터 처리**: 사용자가 앱에서 불러온 파일과 작업 결과는 사용자의 기기 안에서 처리·저장됩니다.
-- **외부 서비스 연동**: 연동되는 외부 서비스가 생기면 이 항목에 추가로 안내합니다.
+### 개인정보처리방침 (요약)
 
-## 9. 문의처
-
-- **개발자**: DonsNote
-- **이메일**: [neveradio@gmail.com](mailto:neveradio@gmail.com)
-
-## 10. 방침의 변경
-
-이 방침의 내용이 바뀌면 이 페이지를 통해 알립니다.
-
-- **시행일**: 2026년 12월 21일
+ShortsMaker.Don은 4x4factory 채널 운영자만 사용하는 개인용 도구입니다. TikTok 로그인 시 기본 프로필(open ID, 표시 이름)과 초안 업로드 권한만 받고, YouTube는 업로드 권한만 받습니다. 토큰은 운영자 컴퓨터에만 저장되며 외부 서버로 보내지 않습니다. 다른 사용자의 정보는 수집하지 않고, 제3자에게 제공하지 않습니다. TikTok·Google 설정에서 언제든 권한을 해제할 수 있고, 토큰 파일을 지우면 저장된 정보가 모두 삭제됩니다.

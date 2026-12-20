@@ -34,6 +34,10 @@ export default function Footer() {
         <Link href="/privacy" style={{ color: "var(--text-muted)" }} className="underline">
           개인정보처리방침
         </Link>
+        {" · "}
+        <Link href="/terms" style={{ color: "var(--text-muted)" }} className="underline">
+          이용약관
+        </Link>
       </p>
     </footer>
   );
